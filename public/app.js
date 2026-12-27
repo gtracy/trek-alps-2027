@@ -65,14 +65,16 @@
     tripSubtab: {
       'swiss-gravel': 'moments',
       slovenia: 'moments',
-      'germany-austria': 'moments',
-      switzerland: 'moments',
+      'valleys-dolomites': 'moments',
+      sardinia: 'moments',
+      acadia: 'moments',
     },
     tripDayIndex: {
       'swiss-gravel': 0,
       slovenia: 0,
-      'germany-austria': 0,
-      switzerland: 0,
+      'valleys-dolomites': 0,
+      sardinia: 0,
+      acadia: 0,
     },
     selectedLens: 'quiet',
     selectedDateKey: 'swiss-gravel|Aug 22–26',
@@ -289,10 +291,10 @@
 
         <div class="intro-top">
           <div class="intro-copy">
-            <p class="eyebrow">Summer 2027 · Five Riders · One Unforgettable Week</p>
-            <h1 class="display-h1">The Alps, Together.</h1>
+            <p class="eyebrow">Summer 2027 · Five Riders · Five Worlds</p>
+            <h1 class="display-h1">Five Ways to Ride 2027.</h1>
             <p class="lead-copy">
-              Four extraordinary Trek Travel journeys across Switzerland, Slovenia, Bavaria, and Northern Italy—curated for quiet roads, effortless mixed e-bike riding, and moments our family will remember forever.
+              Five extraordinary Trek Travel journeys—from glacier gravel in Switzerland and Slovenia’s emerald lakes to the Dolomites, Sardinia’s turquoise coast, and Maine’s Acadia National Park—curated for quiet roads, effortless mixed e-bike riding, and moments our family will remember forever.
             </p>
             <div class="intro-actions">
               <button type="button" class="btn-primary" id="intro-start-btn">
@@ -312,7 +314,7 @@
 
         <div class="intro-deck">
           <div class="intro-deck-label">
-            <span>Four Finalists — Hover to Preview, Click to Explore</span>
+            <span>Five Finalists — Hover to Preview, Click to Explore</span>
             <span>May 1 – Aug 31, 2027 Window</span>
           </div>
           <div class="intro-cards">${cardsHtml}</div>
@@ -474,7 +476,7 @@
     const tabs = [
       { id: 'moments', label: 'Signature Moments' },
       { id: 'days', label: `Day-by-Day (${trip.days.length} Days)` },
-      { id: 'hotels', label: `Where We Stay (${trip.hotels.length})` },
+      { id: 'hotels', label: trip.hotelTabLabel || `Where We Stay (${trip.hotels.length})` },
       { id: 'gallery', label: `Photo Archive (${trip.gallery.length})` },
     ];
 
@@ -590,7 +592,7 @@
     const crowdBands = DATA.crowdEvents
       .map((ev) => {
         const left = pct(ev.start);
-        const width = Math.max(9.5, pct(ev.end) - left);
+        const width = Math.max(11.5, pct(ev.end) - left);
         const top = (ev.lane || 0) * 28;
         return `<div class="crowd-band ${ev.tone}" style="left:${left}%; width:${width}%; top:${top}px" title="${escapeHtml(ev.label)} (${escapeHtml(ev.region)})">${escapeHtml(ev.label)}</div>`;
       })
@@ -625,10 +627,10 @@
 
     return `
       <section class="section-wrap" aria-label="2027 Summer Calendar and Comparison">
-        <p class="eyebrow">06 · Timing the Quietest Windows (May 1 – Aug 31, 2027)</p>
+        <p class="eyebrow">07 · Timing the Quietest Windows (May 1 – Aug 31, 2027)</p>
         <h1 class="display-h1">When to Go — and What to Skip.</h1>
         <p class="lead-copy">
-          High Alpine passes stay snowbound through May, while August brings Bavaria’s school break and Italy’s Ferragosto rush. Click any 2027 departure below to inspect our quietest sweet spots.
+          Sardinia runs only through mid-June before Mediterranean heat sets in, while July 4th, the Dolomites Maratona, and Italy’s Ferragosto bring peak crowds. Click any 2027 departure below to inspect our quietest sweet spots.
         </p>
 
         <div class="calendar-panel">
@@ -658,7 +660,7 @@
               <div class="cal-crowd-strip">
                 <div class="cal-row-label">
                   <strong>Watch-Out Waves</strong>
-                  <span>European holidays & festivals</span>
+                  <span>Holidays, heat & festivals</span>
                 </div>
                 <div class="cal-crowd-track">${crowdBands}</div>
               </div>
@@ -727,8 +729,9 @@
     const shortNames = {
       'swiss-gravel': 'Swiss Gravel',
       slovenia: 'Slovenia',
-      'germany-austria': 'Bavaria & Austria',
-      switzerland: 'Switzerland',
+      'valleys-dolomites': 'Dolomites',
+      sardinia: 'Sardinia',
+      acadia: 'Acadia',
     };
 
     const ballotsHtml = state.familyBallots
@@ -778,7 +781,7 @@
       .join('');
 
     const heroBackdrop = winner ? winner.heroImage : DATA.trips[1].heroImage;
-    const heroAlt = winner ? winner.name : 'European Alps cycling panorama';
+    const heroAlt = winner ? winner.name : 'Summer 2027 family cycling panorama';
     const heroKicker = !hasVotes
       ? `0 of ${totalVoters} Votes Cast`
       : tied
@@ -808,7 +811,7 @@
 
     return `
       <section class="section-wrap" aria-label="Family Live Vote">
-        <p class="eyebrow">07 · Living Room Decision Time</p>
+        <p class="eyebrow">08 · Living Room Decision Time</p>
         <h1 class="display-h1">Where Are We Pedaling in 2027?</h1>
         <p class="lead-copy">
           Tap each person’s favorite destination—Mom, Dad, Emma, Anna, and Charlie—and watch our frontrunner take the lead right on the TV.
@@ -922,11 +925,11 @@
       openLightbox(trip.gallery, 0, `${trip.name} · Photo Archive`);
       return;
     }
-    // Opening highlight reel across all 4 trips
+    // Opening highlight reel across all 5 trips
     const bestOf = DATA.trips.flatMap((t) =>
       t.gallery.slice(0, 4).map((g) => ({ src: g.src, caption: `${t.name} — ${g.caption}` }))
     );
-    openLightbox(bestOf, 0, 'Alps 2027 · Best-Of Highlights Reel');
+    openLightbox(bestOf, 0, 'Summer 2027 · Best-Of Highlights Reel');
   }
 
   // Reset returnValue on close (Modern Web Guidance dialog best practice)
