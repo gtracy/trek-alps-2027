@@ -2012,3 +2012,717 @@ dialog.notes-panel {
     min-width: 960px;
   }
 }
+
+/* ==========================================================================
+   ACADIA CHAPTER — "Let's bike Maine" Flat-Vector Illustrated Poster Theme
+   Mirrors the vibrant blush-pink / royal-indigo / pine-green / golden-sun
+   / lobster-red storybook aesthetic exclusively for Chapter 06 (Acadia).
+   ========================================================================== */
+
+.trip-chapter--acadia {
+  --ac-pink: #ffb5d5;
+  --ac-sun: #ffcb1f;
+  --ac-indigo: #2417a8;
+  --ac-navy: #140a55;
+  --ac-violet: #5546ae;
+  --ac-pine: #00604a;
+  --ac-pine-deep: #004b3a;
+  --ac-blue: #1e9be8;
+  --ac-lobster: #ff4030;
+  --ac-lobster-dark: #b81d1a;
+
+  background: var(--ac-navy);
+  color: #ffffff;
+  font-family: var(--font-sans);
+  padding-bottom: 2.5rem;
+}
+
+/* Override serif headings to bold geometric sans inside Acadia */
+.trip-chapter--acadia h1,
+.trip-chapter--acadia h2,
+.trip-chapter--acadia h3,
+.trip-chapter--acadia .day-num {
+  font-family: var(--font-sans);
+}
+
+/* Slide 1 Poster Hero */
+.trip-hero--acadia {
+  min-height: clamp(500px, 62vh, 600px);
+  background: var(--ac-pink);
+  border-bottom: none;
+  align-items: stretch;
+}
+
+.acadia-hero-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.acadia-hero-inner {
+  align-items: flex-start;
+  padding: clamp(1.6rem, 3.2vh, 2.5rem) 0 clamp(2.8rem, 5vh, 3.8rem);
+}
+
+.acadia-hero-left {
+  max-width: 740px;
+  width: 100%;
+}
+
+.trip-hero--acadia .trip-region {
+  color: var(--ac-indigo);
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  margin-bottom: 0.25rem;
+}
+
+.acadia-display-h1 {
+  margin: 0;
+  color: var(--ac-indigo);
+  display: flex;
+  flex-direction: column;
+  gap: 0.02em;
+}
+
+.acadia-h1-lead {
+  font-size: clamp(1.45rem, 2.6vw, 2.45rem);
+  font-weight: 500;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+}
+
+.acadia-h1-main {
+  font-size: clamp(2.7rem, 5.5vw, 4.9rem);
+  font-weight: 600;
+  line-height: 0.94;
+  letter-spacing: -0.035em;
+}
+
+.acadia-hero-bottom {
+  margin-top: clamp(1.15rem, 2.5vh, 2.1rem);
+  background: var(--ac-pine);
+  border: 2px solid rgba(255, 203, 31, 0.6);
+  border-radius: 18px;
+  padding: 1.05rem 1.25rem 1.15rem;
+  box-shadow: 0 14px 32px rgba(20, 10, 85, 0.24);
+}
+
+.acadia-hero-kicker {
+  margin: 0;
+  font-size: clamp(1.1rem, 1.7vw, 1.55rem);
+  font-weight: 700;
+  color: var(--ac-sun);
+  line-height: 1.15;
+}
+
+.trip-hero--acadia .trip-hero-tagline {
+  color: #ffffff;
+  font-size: clamp(0.9rem, 1.08vw, 1.04rem);
+  margin: 0.35rem 0 0;
+  max-width: 60ch;
+}
+
+.trip-hero--acadia .trip-quick-bar {
+  margin-top: 0.85rem;
+  gap: 0.45rem;
+}
+
+.trip-hero--acadia .quick-chip {
+  background: var(--ac-pine-deep);
+  border: 1.5px solid rgba(255, 255, 255, 0.24);
+  backdrop-filter: none;
+  border-radius: 999px;
+  padding: 0.32rem 0.78rem;
+  font-size: 0.75rem;
+  color: #ffffff;
+}
+
+.trip-hero--acadia .quick-chip strong {
+  color: var(--ac-sun);
+}
+
+.acadia-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.85rem 1.25rem;
+  margin-top: 0.95rem;
+}
+
+.acadia-cta-btn {
+  background: var(--ac-lobster);
+  color: #ffffff;
+  border: 2px solid #ffffff;
+  box-shadow: 0 6px 0 var(--ac-navy);
+  padding: 0.72rem 1.35rem;
+}
+
+.acadia-cta-btn:hover {
+  background: var(--ac-sun);
+  color: var(--ac-navy);
+  border-color: var(--ac-navy);
+  filter: none;
+}
+
+.acadia-price-col {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.22rem;
+}
+
+.trip-hero--acadia .price-whisper {
+  text-align: left;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 0.8rem;
+}
+
+.trip-hero--acadia .trek-source-link {
+  color: var(--ac-sun);
+  border-bottom-color: rgba(255, 203, 31, 0.55);
+}
+
+.trip-hero--acadia .trek-source-link:hover {
+  color: #ffffff;
+  border-bottom-color: #ffffff;
+}
+
+/* Subnav Bar (Slide-style vivid pills) */
+.trip-chapter--acadia .subnav-bar {
+  margin-top: 0;
+  padding: 1.15rem 0 0.95rem;
+  border-bottom: 2px solid rgba(255, 203, 31, 0.32);
+}
+
+.trip-chapter--acadia .subtab {
+  background: var(--ac-indigo);
+  border: 1.5px solid rgba(255, 255, 255, 0.25);
+  color: rgba(255, 255, 255, 0.88);
+  font-weight: 700;
+}
+
+.trip-chapter--acadia .subtab:hover {
+  background: var(--ac-violet);
+  color: #ffffff;
+}
+
+.trip-chapter--acadia .subtab[aria-selected="true"] {
+  background: var(--ac-lobster);
+  border-color: #ffffff;
+  color: #ffffff;
+}
+
+.trip-chapter--acadia .subnav-meta {
+  color: var(--ac-sun);
+  font-weight: 600;
+}
+
+/* Slide 2 & Slide 4 Poster Duo Banner */
+.acadia-poster-duo {
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+  gap: 1.15rem;
+  margin-bottom: 1.25rem;
+}
+
+.acadia-duo-card {
+  border-radius: var(--radius-lg);
+  padding: 1.35rem 1.45rem;
+  border: 2px solid rgba(255, 255, 255, 0.16);
+}
+
+.acadia-duo-route {
+  background: var(--ac-pine);
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 1.1rem;
+  align-items: center;
+}
+
+.acadia-duo-peaks {
+  background: var(--ac-indigo);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.acadia-duo-kicker {
+  margin: 0 0 0.3rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ac-sun);
+}
+
+.acadia-duo-card h3 {
+  margin: 0 0 0.5rem;
+  font-size: clamp(1.3rem, 1.85vw, 1.68rem);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: #ffffff;
+}
+
+.acadia-duo-card p {
+  margin: 0;
+  font-size: 0.88rem;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.acadia-duo-facts {
+  list-style: none;
+  padding: 0;
+  margin: 0.85rem 0 0;
+  display: grid;
+  gap: 0.45rem;
+  font-size: 0.82rem;
+  color: #ffffff;
+}
+
+.acadia-duo-facts li {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+
+.acadia-duo-facts span {
+  display: inline-block;
+  padding: 0.12rem 0.5rem;
+  border-radius: 999px;
+  background: var(--ac-sun);
+  color: var(--ac-navy);
+  font-weight: 700;
+  font-size: 0.7rem;
+  white-space: nowrap;
+}
+
+.acadia-route-svg {
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+  border: 2px solid rgba(255, 203, 31, 0.35);
+}
+
+.acadia-peaks-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.65rem;
+  margin-top: 1rem;
+  text-align: center;
+}
+
+.acadia-peak-item {
+  background: rgba(20, 10, 85, 0.5);
+  border: 1.5px solid rgba(255, 255, 255, 0.16);
+  border-radius: 14px;
+  padding: 0.65rem 0.45rem 0.75rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.12rem;
+}
+
+.acadia-peak-item svg {
+  width: 100%;
+  max-width: 78px;
+  height: auto;
+}
+
+.acadia-peak-item strong {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.acadia-peak-item span {
+  font-size: 0.7rem;
+  color: var(--ac-sun);
+  font-weight: 600;
+}
+
+.acadia-peak-item em {
+  font-style: normal;
+  font-size: 0.68rem;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* Color-Blocked Signature Moment Cards (Authentic Trek Photos + Maine Palette) */
+.trip-chapter--acadia .moment-card {
+  border-width: 2px;
+  border-color: rgba(255, 255, 255, 0.18);
+  border-radius: 18px;
+}
+
+.trip-chapter--acadia .moment-card.tone-pine {
+  background: var(--ac-pine);
+}
+.trip-chapter--acadia .moment-card.tone-indigo {
+  background: var(--ac-indigo);
+}
+.trip-chapter--acadia .moment-card.tone-stars {
+  background: #1b116d;
+  border-color: rgba(255, 203, 31, 0.38);
+}
+.trip-chapter--acadia .moment-card.tone-pink {
+  background: var(--ac-pink);
+  border-color: var(--ac-sun);
+}
+
+.trip-chapter--acadia .moment-tag {
+  color: var(--ac-sun);
+}
+
+.trip-chapter--acadia .moment-copy h3 {
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: -0.02em;
+}
+
+.trip-chapter--acadia .moment-copy p {
+  color: rgba(255, 255, 255, 0.88);
+}
+
+/* High-contrast indigo typography on the blush-pink card */
+.trip-chapter--acadia .moment-card.tone-pink .moment-tag {
+  color: var(--ac-lobster-dark);
+}
+.trip-chapter--acadia .moment-card.tone-pink .moment-copy h3 {
+  color: var(--ac-indigo);
+}
+.trip-chapter--acadia .moment-card.tone-pink .moment-copy p {
+  color: var(--ac-navy);
+}
+
+.trip-chapter--acadia .zoom-hint {
+  background: var(--ac-navy);
+  color: var(--ac-sun);
+  border: 1.5px solid var(--ac-sun);
+}
+
+/* Verdict Row & Slide 5 "Raise a Claw!" Callout */
+.trip-chapter--acadia .verdict-box {
+  background: var(--ac-pine);
+  border: 2px solid rgba(255, 255, 255, 0.18);
+  border-radius: 18px;
+}
+
+.trip-chapter--acadia .verdict-box.tradeoff {
+  background: var(--ac-indigo);
+}
+
+.trip-chapter--acadia .verdict-box h3 {
+  color: var(--ac-sun);
+}
+
+.trip-chapter--acadia .verdict-box p {
+  color: #ffffff;
+}
+
+.acadia-claw-banner {
+  margin-top: 1.25rem;
+  border-radius: 18px;
+  padding: 1.15rem 1.45rem;
+  background: linear-gradient(90deg, #1b116d 0%, var(--ac-indigo) 100%);
+  border: 2px solid var(--ac-sun);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 1.5rem;
+}
+
+.acadia-claw-copy strong {
+  display: block;
+  font-size: clamp(1.15rem, 1.75vw, 1.5rem);
+  font-weight: 700;
+  color: var(--ac-sun);
+  letter-spacing: -0.02em;
+}
+
+.acadia-claw-copy span {
+  font-size: 0.84rem;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.acadia-claws-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.acadia-claw-btn {
+  padding: 0.72rem 1.3rem;
+  border-radius: 999px;
+  border: 2px solid #ffffff;
+  background: var(--ac-lobster);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.88rem;
+  transition: transform 0.15s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.acadia-claw-btn:hover {
+  background: var(--ac-sun);
+  color: var(--ac-navy);
+  border-color: var(--ac-navy);
+  transform: translateY(-2px);
+}
+
+/* Day-by-Day Explorer (Slides 3, 4, 5 Moods + Dashed Road Progress Rail) */
+.trip-chapter--acadia .day-btn {
+  background: rgba(36, 23, 168, 0.55);
+  border: 1.5px solid rgba(255, 255, 255, 0.18);
+  border-radius: 14px;
+}
+
+.trip-chapter--acadia .day-btn:hover {
+  background: var(--ac-indigo);
+}
+
+.trip-chapter--acadia .day-btn[aria-selected="true"] {
+  background: var(--ac-lobster);
+  border-color: #ffffff;
+}
+
+.trip-chapter--acadia .day-num {
+  color: var(--ac-sun);
+  font-weight: 700;
+}
+
+.trip-chapter--acadia .day-btn[aria-selected="true"] .day-num,
+.trip-chapter--acadia .day-btn[aria-selected="true"] .day-btn-meta span {
+  color: #ffffff;
+}
+
+.trip-chapter--acadia .day-btn-meta span {
+  color: rgba(255, 255, 255, 0.76);
+}
+
+.trip-chapter--acadia .day-stage {
+  border-width: 2px;
+  border-color: var(--ac-sun);
+}
+
+.trip-chapter--acadia .day-stage[data-acadia-mood="stars"] {
+  background:
+    radial-gradient(circle at 86% 18%, rgba(255, 255, 255, 0.35) 1.5px, transparent 2.5px),
+    radial-gradient(circle at 72% 30%, rgba(255, 203, 31, 0.5) 2px, transparent 3px),
+    radial-gradient(circle at 92% 44%, rgba(255, 255, 255, 0.3) 1.5px, transparent 2.5px),
+    linear-gradient(135deg, #140a55 0%, #2b1d8c 60%, #5546ae 100%);
+}
+
+.trip-chapter--acadia .day-stage[data-acadia-mood="acadia"] {
+  background: var(--ac-indigo);
+}
+
+.trip-chapter--acadia .day-stage[data-acadia-mood="lobster"] {
+  background: linear-gradient(180deg, #ffb5d5 0%, #ffb5d5 14px, #140a55 14px, #140a55 100%);
+}
+
+.trip-chapter--acadia .day-stage-route {
+  color: var(--ac-sun);
+}
+
+.trip-chapter--acadia .day-stage-copy h3 {
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.trip-chapter--acadia .day-stats-pill {
+  background: var(--ac-sun);
+  color: var(--ac-navy);
+  border-color: var(--ac-sun);
+  font-weight: 700;
+}
+
+.trip-chapter--acadia .day-stage-desc {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.trip-chapter--acadia .day-highlight-note {
+  background: rgba(0, 96, 74, 0.75);
+  border-left: 4px solid var(--ac-sun);
+  color: #ffffff;
+}
+
+/* Signature Bottom Dashed-Yellow Road Progress Rail (Slides 3–5!) */
+.acadia-road-rail {
+  position: relative;
+  margin-top: 1.35rem;
+  padding: 0.75rem 1.25rem;
+  border-radius: 999px;
+  background: var(--ac-pine);
+  border: 2px solid rgba(255, 255, 255, 0.22);
+  display: flex;
+  align-items: center;
+}
+
+.acadia-road-line {
+  position: absolute;
+  left: 1.25rem;
+  right: 1.25rem;
+  top: 50%;
+  height: 12px;
+  transform: translateY(-50%);
+  border-radius: 999px;
+  background:
+    repeating-linear-gradient(
+      90deg,
+      transparent 0 14px,
+      var(--ac-indigo) 14px 28px
+    ) center / 100% 3px no-repeat,
+    var(--ac-sun);
+}
+
+.acadia-road-stops {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.acadia-road-stop {
+  min-width: 38px;
+  height: 34px;
+  padding: 0 0.75rem;
+  border-radius: 999px;
+  border: 3px solid var(--ac-indigo);
+  background: #ffffff;
+  color: var(--ac-indigo);
+  font-size: 0.78rem;
+  font-weight: 700;
+  transition: transform 0.18s ease, background-color 0.2s ease;
+}
+
+.acadia-road-stop:hover {
+  transform: scale(1.08);
+}
+
+.acadia-road-stop.active {
+  background: var(--ac-lobster);
+  border-color: #ffffff;
+  color: #ffffff;
+  padding: 0 1.15rem;
+  box-shadow: 0 4px 12px rgba(20, 10, 85, 0.45);
+}
+
+/* Hotels & Photo Archive inside Acadia */
+.trip-chapter--acadia .hotel-card {
+  border-width: 2px;
+  border-color: rgba(255, 255, 255, 0.2);
+  border-radius: 18px;
+}
+
+.trip-chapter--acadia .hotel-card.tone-pine {
+  background: var(--ac-pine);
+}
+
+.trip-chapter--acadia .hotel-card.tone-indigo {
+  background: var(--ac-indigo);
+}
+
+.trip-chapter--acadia .hotel-meta {
+  color: var(--ac-sun);
+  font-weight: 700;
+}
+
+.trip-chapter--acadia .hotel-body h3 {
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.trip-chapter--acadia .hotel-body p {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.trip-chapter--acadia .gallery-intro {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.trip-chapter--acadia .gallery-intro .btn-ghost {
+  background: var(--ac-lobster);
+  border-color: #ffffff;
+  color: #ffffff;
+}
+
+.trip-chapter--acadia .gallery-intro .btn-ghost:hover {
+  background: var(--ac-sun);
+  border-color: var(--ac-navy);
+  color: var(--ac-navy);
+}
+
+.trip-chapter--acadia .gallery-tile {
+  border: 2px solid rgba(255, 255, 255, 0.22);
+  border-radius: 14px;
+}
+
+.trip-chapter--acadia .gallery-tile:hover {
+  border-color: var(--ac-sun);
+}
+
+.trip-chapter--acadia .gallery-tile-cap {
+  background: linear-gradient(180deg, transparent, rgba(20, 10, 85, 0.94));
+}
+
+/* Responsive Adjustments for Acadia Poster Theme */
+@media (max-width: 1180px) {
+  .acadia-poster-duo {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  .trip-hero--acadia {
+    min-height: 0;
+  }
+  /* On narrow phones, keep the cycling lobster visible as a crisp illustrated banner at the top,
+     then display the text cleanly below with zero overlap! */
+  .acadia-hero-svg {
+    position: relative;
+    height: 215px;
+    display: block;
+  }
+  .trip-hero--acadia {
+    display: flex;
+    flex-direction: column;
+    background: var(--ac-pine);
+  }
+  .acadia-hero-inner {
+    padding: 1.25rem 0 1.45rem;
+  }
+  .trip-hero--acadia .trip-region {
+    color: var(--ac-pink);
+  }
+  .acadia-display-h1 {
+    color: #ffffff;
+  }
+  .acadia-h1-lead {
+    color: var(--ac-pink);
+  }
+  .acadia-hero-bottom {
+    margin-top: 0.9rem;
+    padding: 0.95rem 1rem;
+    background: var(--ac-pine-deep);
+  }
+  .acadia-duo-route {
+    grid-template-columns: 1fr;
+  }
+  .acadia-claw-banner {
+    padding: 1rem 1.05rem;
+  }
+  .acadia-road-rail {
+    padding: 0.65rem 0.7rem;
+  }
+  .acadia-road-stop {
+    padding: 0 0.55rem;
+    font-size: 0.72rem;
+  }
+}
+

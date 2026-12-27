@@ -323,15 +323,272 @@
     `;
   }
 
+  /* ========================================================================
+     Acadia Flat-Vector Illustrated Poster Helpers ("Let's bike Maine" style)
+     ======================================================================== */
+
+  function renderAcadiaHeroArt() {
+    return `
+      <svg class="acadia-hero-svg" viewBox="0 0 1440 520" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+        <!-- Blush Pink Sky -->
+        <rect width="1440" height="520" fill="#ffb5d5"/>
+        <!-- Giant Golden Sun -->
+        <circle cx="1118" cy="222" r="198" fill="#ffcb1f"/>
+        <!-- Rolling Cerulean Hills -->
+        <path d="M-40 370 Q175 245 390 320 Q600 218 825 322 Q1035 235 1235 316 Q1355 275 1480 326 L1480 520 L-40 520 Z" fill="#1e9be8"/>
+        <!-- Pine Tree Silhouettes on Ridge -->
+        <g fill="#00604a">
+          <polygon points="818,358 836,274 854,358"/>
+          <polygon points="852,356 876,248 900,356"/>
+          <polygon points="902,358 920,282 938,358"/>
+          <polygon points="1352,366 1372,268 1392,366"/>
+          <polygon points="1390,370 1412,286 1434,370"/>
+        </g>
+        <!-- Pine Forest Foreground Hill -->
+        <path d="M-40 378 Q260 302 585 374 Q920 444 1225 352 Q1350 318 1480 364 L1480 520 L-40 520 Z" fill="#00604a"/>
+
+        <!-- Dashed Yellow-and-Indigo Road -->
+        <path d="M-20 478 Q380 456 760 462 T1460 456" fill="none" stroke="#ffcb1f" stroke-width="24"/>
+        <path d="M-20 478 Q380 456 760 462 T1460 456" fill="none" stroke="#2417a8" stroke-width="4" stroke-dasharray="22 22"/>
+
+        <!-- Cycling Maine Lobster Mascot -->
+        <g transform="translate(880, 128)">
+          <!-- Back & Front Wheels -->
+          <g transform="translate(132, 272)">
+            <circle r="68" fill="#140a55"/>
+            <circle r="54" fill="none" stroke="#ffffff" stroke-width="4"/>
+            <g stroke="#ffffff" stroke-width="2.6">
+              <line x1="-54" y1="0" x2="54" y2="0"/>
+              <line x1="0" y1="-54" x2="0" y2="54"/>
+              <line x1="-38" y1="-38" x2="38" y2="38"/>
+              <line x1="-38" y1="38" x2="38" y2="-38"/>
+            </g>
+            <circle r="9" fill="#2417a8"/>
+          </g>
+          <g transform="translate(362, 272)">
+            <circle r="68" fill="#140a55"/>
+            <circle r="54" fill="none" stroke="#ffffff" stroke-width="4"/>
+            <g stroke="#ffffff" stroke-width="2.6">
+              <line x1="-54" y1="0" x2="54" y2="0"/>
+              <line x1="0" y1="-54" x2="0" y2="54"/>
+              <line x1="-38" y1="-38" x2="38" y2="38"/>
+              <line x1="-38" y1="38" x2="38" y2="-38"/>
+            </g>
+            <circle r="9" fill="#2417a8"/>
+          </g>
+
+          <!-- Bicycle Frame (Deep Royal Indigo) -->
+          <g fill="none" stroke="#2417a8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="132,272 226,272 318,176 196,176 132,272"/>
+            <line x1="196" y1="176" x2="226" y2="272"/>
+            <line x1="312" y1="162" x2="362" y2="272"/>
+            <!-- Drop Handlebars -->
+            <path d="M312 162 L344 162 Q364 162 364 182 Q364 198 346 198"/>
+            <!-- Saddle -->
+            <line x1="176" y1="168" x2="216" y2="168" stroke="#140a55" stroke-width="10"/>
+          </g>
+          <!-- Yellow Crankset -->
+          <circle cx="226" cy="272" r="18" fill="#ffcb1f" stroke="#140a55" stroke-width="4"/>
+
+          <!-- Lobster Pedaling Legs -->
+          <path d="M214 148 L254 202 L226 266" fill="none" stroke="#ff4030" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M214 148 L254 202 L226 266" fill="none" stroke="#b81d1a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M236 148 L290 218 L258 294" fill="none" stroke="#ff4030" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Yellow Cycling Shoe -->
+          <path d="M242 296 L278 296 L284 310 L242 310 Z" fill="#ffcb1f" stroke="#140a55" stroke-width="3"/>
+
+          <!-- Lobster Tail Fan -->
+          <g fill="#ff4030" stroke="#b81d1a" stroke-width="3">
+            <ellipse cx="48" cy="144" rx="28" ry="15" transform="rotate(-24 48 144)"/>
+            <ellipse cx="44" cy="166" rx="26" ry="13" transform="rotate(14 44 166)"/>
+            <ellipse cx="64" cy="176" rx="24" ry="13" transform="rotate(42 64 176)"/>
+          </g>
+
+          <!-- Segmented Lobster Body -->
+          <g fill="#ff4030" stroke="#b81d1a" stroke-width="3">
+            <ellipse cx="102" cy="148" rx="38" ry="28" transform="rotate(-12 102 148)"/>
+            <ellipse cx="144" cy="138" rx="40" ry="33" transform="rotate(-18 144 138)"/>
+            <ellipse cx="188" cy="122" rx="44" ry="38" transform="rotate(-20 188 122)"/>
+            <!-- Head / Carapace -->
+            <ellipse cx="256" cy="94" rx="68" ry="50" transform="rotate(-18 256 94)"/>
+          </g>
+
+          <!-- Sweeping Antennae -->
+          <path d="M262 46 Q210 4 128 8" fill="none" stroke="#b81d1a" stroke-width="3.5" stroke-linecap="round"/>
+          <path d="M270 54 Q216 20 140 28" fill="none" stroke="#b81d1a" stroke-width="3" stroke-linecap="round"/>
+
+          <!-- Front Arm Reaching for Handlebars -->
+          <path d="M294 124 L334 156 L362 152" fill="none" stroke="#ff4030" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M352 142 C372 132 396 144 388 164 C378 176 356 172 348 158 Z" fill="#ff4030" stroke="#b81d1a" stroke-width="3"/>
+
+          <!-- Raised Waving Claw! -->
+          <path d="M298 106 L342 82 L364 56" fill="none" stroke="#ff4030" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M350 56 C344 24 370 -4 388 4 C394 18 386 38 388 46 C398 32 418 16 428 24 C438 46 414 82 384 94 C362 96 350 76 350 56 Z" fill="#ff4030" stroke="#b81d1a" stroke-width="3"/>
+
+          <!-- Yellow Bike Helmet with Indigo Stripes -->
+          <path d="M214 78 C216 36 268 18 308 42 C316 48 318 56 312 62 L218 86 Z" fill="#ffcb1f" stroke="#140a55" stroke-width="4" stroke-linejoin="round"/>
+          <path d="M234 52 Q264 38 294 48" fill="none" stroke="#140a55" stroke-width="3.5" stroke-linecap="round"/>
+          <path d="M230 66 Q262 52 296 60" fill="none" stroke="#140a55" stroke-width="3.5" stroke-linecap="round"/>
+          <!-- Chin Strap -->
+          <path d="M254 78 L272 122 L292 108" fill="none" stroke="#140a55" stroke-width="3.2" stroke-linecap="round"/>
+
+          <!-- Googly Eye & Cheerful Smile -->
+          <circle cx="318" cy="60" r="15" fill="#ffffff" stroke="#140a55" stroke-width="3.2"/>
+          <circle cx="322" cy="58" r="6.5" fill="#140a55"/>
+          <path d="M288 104 Q306 118 322 100" fill="none" stroke="#140a55" stroke-width="4" stroke-linecap="round"/>
+        </g>
+      </svg>
+    `;
+  }
+
+  function renderAcadiaOverviewBanner() {
+    return `
+      <section class="acadia-poster-duo" aria-label="Maine and Acadia illustrated route overview">
+        <!-- Slide 2 Homage: Pine Green Route Map + Moose -->
+        <div class="acadia-duo-card acadia-duo-route">
+          <div class="acadia-duo-copy">
+            <p class="acadia-duo-kicker">North Woods → Atlantic Coast</p>
+            <h3>Five days, four nights, one big ride</h3>
+            <p>Two nights at the historic 1890 Greenville Inn on Moosehead Lake, then two nights oceanfront in Bar Harbor right beside Acadia National Park.</p>
+            <ul class="acadia-duo-facts">
+              <li><span>~60% Gravel</span> Smooth logging lanes & Rockefeller carriage roads</li>
+              <li><span>Zero Jet Lag</span> Easy domestic flight into Bangor (BGR)</li>
+              <li><span>All E-Bikes</span> Both Verve+ (incl.) & Checkpoint+ SL 6 AXS</li>
+            </ul>
+          </div>
+          <svg class="acadia-route-svg" viewBox="0 0 280 230" aria-hidden="true">
+            <rect width="280" height="230" rx="14" fill="#004d3b"/>
+            <!-- Pine trees -->
+            <g fill="#006e54">
+              <polygon points="210,56 222,22 234,56"/>
+              <polygon points="236,68 248,30 260,68"/>
+              <polygon points="222,102 234,68 246,102"/>
+              <polygon points="40,124 52,88 64,124"/>
+              <polygon points="18,150 30,114 42,150"/>
+            </g>
+            <!-- Moosehead Lake -->
+            <path d="M84 14 Q104 18 102 48 Q98 70 84 68 Q68 62 72 34 Z" fill="#1e9be8"/>
+            <circle cx="88" cy="40" r="6" fill="#ffcb1f" stroke="#140a55" stroke-width="2"/>
+            <text x="112" y="34" fill="#ffcb1f" font-size="10" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">Moosehead Lake</text>
+            <!-- Atlantic Bay -->
+            <path d="M180 158 Q210 135 280 144 L280 230 L146 230 Q158 186 180 158 Z" fill="#1e9be8"/>
+            <!-- Acadia Island -->
+            <ellipse cx="222" cy="186" rx="26" ry="20" fill="#00604a" stroke="#ffcb1f" stroke-width="2.5"/>
+            <text x="268" y="136" text-anchor="end" fill="#ffffff" font-size="10" font-weight="700" font-family="Plus Jakarta Sans, sans-serif">Acadia &amp; Bar Harbor</text>
+            <!-- Winding Dashed Route -->
+            <path d="M88 46 Q92 86 146 96 Q204 106 206 168" fill="none" stroke="#ffcb1f" stroke-width="7" stroke-linecap="round"/>
+            <path d="M88 46 Q92 86 146 96 Q204 106 206 168" fill="none" stroke="#2417a8" stroke-width="2" stroke-dasharray="6 6"/>
+            <circle cx="88" cy="46" r="5" fill="#ff4030"/>
+            <circle cx="148" cy="96" r="5" fill="#ff4030"/>
+            <circle cx="206" cy="168" r="6" fill="#ff4030" stroke="#ffffff" stroke-width="2"/>
+            <!-- Navy Moose with Pink Antlers -->
+            <g transform="translate(46, 152)">
+              <rect x="14" y="24" width="38" height="22" rx="9" fill="#140a55"/>
+              <rect x="44" y="14" width="16" height="16" rx="6" fill="#140a55"/>
+              <line x1="20" y1="42" x2="20" y2="62" stroke="#140a55" stroke-width="5" stroke-linecap="round"/>
+              <line x1="30" y1="44" x2="30" y2="62" stroke="#140a55" stroke-width="5" stroke-linecap="round"/>
+              <line x1="42" y1="44" x2="42" y2="62" stroke="#140a55" stroke-width="5" stroke-linecap="round"/>
+              <line x1="50" y1="42" x2="50" y2="62" stroke="#140a55" stroke-width="5" stroke-linecap="round"/>
+              <!-- Pink Antlers! -->
+              <path d="M48 16 C40 4 36 0 44 -4 C50 -6 54 6 54 14 Z" fill="#ffb5d5"/>
+              <path d="M55 16 C64 4 72 2 68 -4 C62 -6 56 6 55 14 Z" fill="#ffb5d5"/>
+              <circle cx="56" cy="20" r="1.8" fill="#ffffff"/>
+            </g>
+          </svg>
+        </div>
+
+        <!-- Slide 4 Homage: Royal Indigo Elevation Peaks -->
+        <div class="acadia-duo-card acadia-duo-peaks">
+          <p class="acadia-duo-kicker">Pick Your Daily Pace</p>
+          <h3>Car-free gravel to Cadillac Mountain</h3>
+          <p>Roll relaxed along crushed-granite carriage roads beneath Rockefeller’s stone bridges—or chase the East Coast’s highest coastal peak.</p>
+          <div class="acadia-peaks-row">
+            <div class="acadia-peak-item">
+              <svg viewBox="0 0 96 64" width="84" height="56" aria-hidden="true">
+                <polygon points="8,60 48,34 88,60" fill="#ffb5d5"/>
+              </svg>
+              <strong>25 mi</strong>
+              <span>Day 1 · 1,980 ft</span>
+              <em>North Woods Dirt</em>
+            </div>
+            <div class="acadia-peak-item">
+              <svg viewBox="0 0 96 64" width="84" height="56" aria-hidden="true">
+                <polygon points="8,60 48,20 88,60" fill="#1e9be8"/>
+              </svg>
+              <strong>31 mi</strong>
+              <span>Day 4 · 2,313 ft</span>
+              <em>Carriage Roads</em>
+            </div>
+            <div class="acadia-peak-item">
+              <svg viewBox="0 0 96 64" width="84" height="56" aria-hidden="true">
+                <polygon points="8,60 48,6 88,60" fill="#ffcb1f"/>
+              </svg>
+              <strong>41 mi</strong>
+              <span>Avid · 3,515 ft</span>
+              <em>Cadillac Mtn</em>
+            </div>
+          </div>
+        </div>
+      </section>
+    `;
+  }
+
+  function renderAcadiaClawBanner() {
+    const clawSvg = `
+      <svg viewBox="0 0 44 52" width="38" height="44" aria-hidden="true">
+        <path d="M12 46 C4 36 4 18 14 6 C19 2 22 14 21 24 C25 14 32 4 38 8 C44 18 38 38 28 46 Z" fill="#ff4030" stroke="#b81d1a" stroke-width="2.2"/>
+      </svg>`;
+    return `
+      <div class="acadia-claw-banner">
+        <div class="acadia-claw-copy">
+          <strong>All in favor of Maine & Acadia, raise a claw!</strong>
+          <span>Zero transatlantic flights · Prime quiet dates Jun 27–Jul 1, Jul 18–22, or Aug 15–19, 2027</span>
+        </div>
+        <div class="acadia-claws-group" aria-hidden="true">
+          ${clawSvg}${clawSvg}${clawSvg}${clawSvg}${clawSvg}
+        </div>
+        <button type="button" class="acadia-claw-btn" data-jump-chapter="vote">
+          Go to Family Vote →
+        </button>
+      </div>
+    `;
+  }
+
+  function renderAcadiaRoadRail(days, activeIdx) {
+    return `
+      <div class="acadia-road-rail" role="tablist" aria-label="Jump along Maine five-day road">
+        <div class="acadia-road-line" aria-hidden="true"></div>
+        <div class="acadia-road-stops">
+          ${days
+            .map(
+              (d, i) => `
+            <button
+              type="button"
+              class="acadia-road-stop ${i === activeIdx ? 'active' : ''}"
+              role="tab"
+              aria-selected="${i === activeIdx ? 'true' : 'false'}"
+              data-select-day="${i}"
+            >
+              ${i === activeIdx ? `Day ${d.day}` : `<span>D${d.day}</span>`}
+            </button>`
+            )
+            .join('')}
+        </div>
+      </div>
+    `;
+  }
+
   function renderTripSubview(trip) {
     const activeTab = state.tripSubtab[trip.id] || 'moments';
+    const isAcadia = trip.id === 'acadia';
 
     if (activeTab === 'moments') {
       const spans = ['span-7', 'span-5', 'span-4', 'span-4', 'span-4'];
+      const acadiaTones = ['tone-pine', 'tone-pink', 'tone-stars', 'tone-indigo', 'tone-pine'];
       const cards = trip.highlights
         .map(
           (h, idx) => `
-          <article class="moment-card ${spans[idx] || 'span-4'}">
+          <article class="moment-card ${spans[idx] || 'span-4'} ${isAcadia ? acadiaTones[idx] || 'tone-indigo' : ''}">
             <button
               type="button"
               class="moment-photo-btn"
@@ -351,6 +608,7 @@
         .join('');
 
       return `
+        ${isAcadia ? renderAcadiaOverviewBanner() : ''}
         <div class="moments-grid">${cards}</div>
         <div class="trip-verdict-row">
           <div class="verdict-box">
@@ -362,12 +620,14 @@
             <p>${escapeHtml(trip.honestTradeoff)}</p>
           </div>
         </div>
+        ${isAcadia ? renderAcadiaClawBanner() : ''}
       `;
     }
 
     if (activeTab === 'days') {
       const dIdx = state.tripDayIndex[trip.id] || 0;
       const day = trip.days[dIdx] || trip.days[0];
+      const acadiaMood = dIdx <= 1 ? 'stars' : dIdx <= 3 ? 'acadia' : 'lobster';
       const listHtml = trip.days
         .map(
           (d, i) => `
@@ -390,7 +650,7 @@
       return `
         <div class="day-explorer">
           <div class="day-list" role="tablist" aria-label="Select itinerary day">${listHtml}</div>
-          <article class="day-stage">
+          <article class="day-stage" ${isAcadia ? `data-acadia-mood="${acadiaMood}"` : ''}>
             <button
               type="button"
               class="day-photo-btn"
@@ -411,6 +671,7 @@
             </div>
           </article>
         </div>
+        ${isAcadia ? renderAcadiaRoadRail(trip.days, dIdx) : ''}
       `;
     }
 
@@ -419,8 +680,8 @@
         <div class="hotels-grid">
           ${trip.hotels
             .map(
-              (h) => `
-            <article class="hotel-card">
+              (h, idx) => `
+            <article class="hotel-card ${isAcadia ? (idx === 0 ? 'tone-pine' : 'tone-indigo') : ''}">
               <button
                 type="button"
                 class="hotel-photo-btn"
@@ -473,6 +734,7 @@
 
   function renderTripChapter(trip) {
     const activeTab = state.tripSubtab[trip.id] || 'moments';
+    const isAcadia = trip.id === 'acadia';
     const tabs = [
       { id: 'moments', label: 'Signature Moments' },
       { id: 'days', label: `Day-by-Day (${trip.days.length} Days)` },
@@ -480,8 +742,46 @@
       { id: 'gallery', label: `Photo Archive (${trip.gallery.length})` },
     ];
 
-    return `
-      <div class="trip-chapter" style="--trip-accent: ${trip.accent}">
+    const heroHtml = isAcadia
+      ? `
+        <section class="trip-hero trip-hero--acadia" aria-label="${escapeHtml(trip.name)} overview">
+          ${renderAcadiaHeroArt()}
+          <div class="trip-hero-inner acadia-hero-inner">
+            <div class="trip-hero-left acadia-hero-left">
+              <p class="trip-region">Option ${trip.number} · ${escapeHtml(trip.region)}</p>
+              <h1 class="acadia-display-h1">
+                <span class="acadia-h1-lead">Let’s bike</span>
+                <span class="acadia-h1-main">Maine & Acadia</span>
+              </h1>
+              <div class="acadia-hero-bottom">
+                <p class="acadia-hero-kicker">${escapeHtml(trip.duration)} · Zero Jet Lag</p>
+                <p class="trip-hero-tagline">With Trek Travel, from Moosehead Lake to the Atlantic — North Woods moose ponds, car-free carriage roads & working lobster boats.</p>
+                <div class="trip-quick-bar">
+                  <span class="quick-chip"><strong>Surface:</strong> ${escapeHtml(trip.surface)}</span>
+                  <span class="quick-chip"><strong>E-Bikes:</strong> ${escapeHtml(trip.ebikeOptions)}</span>
+                  <span class="quick-chip"><strong>Prime 2027:</strong> ${escapeHtml(trip.bestDates)}</span>
+                </div>
+                <div class="acadia-hero-actions">
+                  <button type="button" class="btn-primary acadia-cta-btn" data-launch-slideshow="${trip.id}">
+                    Open ${trip.gallery.length}-Photo Cinema Reel
+                  </button>
+                  <div class="acadia-price-col">
+                    <span class="price-whisper">${escapeHtml(trip.priceNote)} · ${escapeHtml(trip.familyBallpark)}</span>
+                    ${
+                      trip.trekUrl
+                        ? `<a class="trek-source-link" href="${escapeHtml(trip.trekUrl)}" target="_blank" rel="noopener noreferrer">
+                            View on Trek Travel
+                            <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+                          </a>`
+                        : ''
+                    }
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>`
+      : `
         <section class="trip-hero" aria-label="${escapeHtml(trip.name)} overview">
           <img class="trip-hero-img" src="${trip.heroImage}" alt="${escapeHtml(trip.heroAlt)}" fetchpriority="high" width="1800" height="1100">
           <div class="trip-hero-scrim" aria-hidden="true"></div>
@@ -512,7 +812,11 @@
               }
             </div>
           </div>
-        </section>
+        </section>`;
+
+    return `
+      <div class="trip-chapter ${isAcadia ? 'trip-chapter--acadia' : ''}" style="--trip-accent: ${trip.accent}">
+        ${heroHtml}
 
         <div class="subnav-bar">
           <div class="subnav-tabs" role="tablist" aria-label="${escapeHtml(trip.name)} views">
@@ -1029,6 +1333,14 @@
         const morphEl = jumpTripBtn.classList.contains('intro-card') ? jumpTripBtn : null;
         goToChapter(idx, morphEl);
       }
+      return;
+    }
+
+    const jumpChapterBtn = target.closest('[data-jump-chapter]');
+    if (jumpChapterBtn) {
+      const cid = jumpChapterBtn.dataset.jumpChapter;
+      const idx = DATA.chapters.findIndex((c) => c.id === cid);
+      if (idx >= 0) goToChapter(idx);
       return;
     }
 
