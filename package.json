@@ -1,0 +1,12 @@
+{
+  "name": "alps-family-cycling-pitch",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interactive TV presentation SPA for our 2027 family Trek Travel cycling trip across the European Alps",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
