@@ -77,7 +77,7 @@
       acadia: 0,
     },
     selectedLens: 'quiet',
-    selectedDateKey: 'swiss-gravel|Aug 22–26',
+    selectedDateKey: 'acadia|Jun 27–Jul 1',
     familyBallots: [
       { id: 0, name: 'Mom', pick: null },
       { id: 1, name: 'Dad', pick: null },
@@ -294,7 +294,7 @@
             <p class="eyebrow">Summer 2027 · Five Riders · Five Worlds</p>
             <h1 class="display-h1">Five Ways to Ride 2027.</h1>
             <p class="lead-copy">
-              Five extraordinary Trek Travel journeys—from glacier gravel in Switzerland and Slovenia’s emerald lakes to the Dolomites, Sardinia’s turquoise coast, and Maine’s Acadia National Park—curated for quiet roads, effortless mixed e-bike riding, and moments our family will remember forever.
+              Five extraordinary Trek Travel journeys—from Maine’s Acadia National Park and Sardinia’s turquoise coast to the Dolomites, Swiss glacier gravel, and Slovenia’s emerald lakes—curated for quiet roads, effortless mixed e-bike riding, and moments our family will remember forever.
             </p>
             <div class="intro-actions">
               <button type="button" class="btn-primary" id="intro-start-btn">

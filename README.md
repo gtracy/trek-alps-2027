@@ -1,15 +1,15 @@
 # Summer 2027 — Family Cycling Presentation
 
-An interactive, single-page presentation (SPA) comparing five 2027 Trek Travel cycling trips—**Swiss Alps Gravel**, **Slovenia & Northern Italy**, **Valleys of the Dolomites**, **Sardinia Island**, and **Maine & Acadia Gravel**—built for presenting in Chrome on a living-room TV or browsing on mobile.
+An interactive, single-page presentation (SPA) comparing five 2027 Trek Travel cycling trips—**Maine & Acadia Gravel**, **Sardinia Island**, **Valleys of the Dolomites**, **Swiss Alps Gravel**, and **Slovenia & Northern Italy**—built for presenting in Chrome on a living-room TV or browsing on mobile.
 
 ## Chapters
 
 1. **Intro** — Full-bleed cinema opener with five interactive destination preview cards
-2. **Swiss Alps Gravel** — Eastern Switzerland (Engadin Valley & St. Moritz), 5d/4n
-3. **Slovenia & Northern Italy** — Lake Bled, Julian Alps, and Friuli wine country, 6d/5n
+2. **Maine & Acadia Gravel** — North Woods, Moosehead Lake, Bar Harbor, and Acadia National Park carriage roads, 5d/4n
+3. **Sardinia Island** — Barbagia limestone mountains, Gallura granite coast, and La Maddalena Archipelago, 6d/5n
 4. **Valleys of the Dolomites** — South Tyrol one-hotel luxury stay, Val Pusteria, Plan de Corones, and Anterselva Lake, 6d/5n
-5. **Sardinia Island** — Barbagia limestone mountains, Gallura granite coast, and La Maddalena Archipelago, 6d/5n
-6. **Maine & Acadia Gravel** — North Woods, Moosehead Lake, Bar Harbor, and Acadia National Park carriage roads, 5d/4n
+5. **Swiss Alps Gravel** — Eastern Switzerland (Engadin Valley & St. Moritz), 5d/4n
+6. **Slovenia & Northern Italy** — Lake Bled, Julian Alps, and Friuli wine country, 6d/5n
 7. **2027 Calendar & Fit** — Interactive May–August 2027 quiet-window planner vs. holiday & heat waves + comparison lenses
 8. **Family Vote** — Live living-room ballot (Mom, Dad, Emma, Anna, Charlie) and frontrunner tally
 
